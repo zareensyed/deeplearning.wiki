@@ -12,4 +12,5 @@
 
 
 ### FAQs
-1. Why initialize NN with small random weights (https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
+1. Why initialize NN with small random weights? (https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
+2. When is AdaGrad recommended for optimization? (https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
