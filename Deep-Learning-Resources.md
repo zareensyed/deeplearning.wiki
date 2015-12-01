@@ -1,5 +1,5 @@
-# Algorithms Explained
+### Algorithms Explained
 1. [Word2Vec](http://alexminnaar.com/word2vec-tutorial-part-i-the-skip-gram-model.html)
 
-# Code
+### Code
 1. [NER - NLP from Scratch](https://github.com/patverga/torch-ner-nlp-from-scratch)
