@@ -9,3 +9,7 @@
 
 ### Code
 1. [NER - NLP from Scratch](https://github.com/patverga/torch-ner-nlp-from-scratch)
+
+
+### FAQs
+1. Why initialize NN with small random weights (https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
