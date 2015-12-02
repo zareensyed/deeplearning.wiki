@@ -6,6 +6,7 @@
 ### Functions
 #### Error Functions
 1. [Why use Cross Entropy] (https://jamesmccaffrey.wordpress.com/2013/11/05/why-you-should-use-cross-entropy-error-instead-of-classification-error-or-mean-squared-error-for-neural-network-classifier-training/)
+2. Activation Functions: (http://nn.readthedocs.org/en/rtd/transfer/)
 
 ### Code
 1. Very simple neural network implementation: http://iamtrask.github.io/2015/07/12/basic-python-network/
