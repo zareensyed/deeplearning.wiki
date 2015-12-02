@@ -1,7 +1,8 @@
 ### Algorithms Explained
 1. [Word2Vec](http://alexminnaar.com/word2vec-tutorial-part-i-the-skip-gram-model.html)
-2. [Recurrent Neural Networks](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
-3. [RNNs LSTM](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+2. Backpropagation hand worked example (http://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)
+3. [Recurrent Neural Networks](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
+4. [RNNs LSTM](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
 ### Functions
 #### Error Functions
