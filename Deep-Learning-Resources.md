@@ -11,7 +11,8 @@
 
 ### Code
 1. Very simple neural network implementation: http://iamtrask.github.io/2015/07/12/basic-python-network/
-1. NER - NLP from Scratch https://github.com/patverga/torch-ner-nlp-from-scratch)
+2. NER - NLP from Scratch https://github.com/patverga/torch-ner-nlp-from-scratch)
+3. RNN LSTM Language modeling Torch code https://github.com/wojzaremba/lstm
 
 
 ### FAQs
