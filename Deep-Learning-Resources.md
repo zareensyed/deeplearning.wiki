@@ -16,3 +16,6 @@
 1. Why initialize NN with small random weights? (https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
 2. When is AdaGrad recommended for optimization? (https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
 3. What is the role of bias in NN? (http://stats.stackexchange.com/questions/159757/in-a-neural-network-do-biases-essentially-need-updates-when-being-trained)
+
+### References:
+1. http://neuralnetworksanddeeplearning.com/
