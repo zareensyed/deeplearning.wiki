@@ -7,7 +7,12 @@
     [Backpropagation with diagrams](http://home.agh.edu.pl/~vlsi/AI/backp_t_en/backprop.html)
 
 3. [Recurrent Neural Networks](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
-4. [RNNs LSTM](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+4. RNNs
+   
+   RNNs LSTM (http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+   RNN applications (http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+
+5.
 
 ### Functions
 #### Error Functions
