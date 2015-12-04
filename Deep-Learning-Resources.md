@@ -31,5 +31,8 @@
 2. When is AdaGrad recommended for optimization? (https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
 3. What is the role of bias in NN? (http://stats.stackexchange.com/questions/159757/in-a-neural-network-do-biases-essentially-need-updates-when-being-trained)
 
+### Datasets
+1. 1-billion word language modeling data set https://code.google.com/p/1-billion-word-language-modeling-benchmark/
+
 ### References:
 1. http://neuralnetworksanddeeplearning.com/
