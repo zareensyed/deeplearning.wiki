@@ -1,5 +1,5 @@
-### Algorithms Explained
-----------------------------
+Deep Leaning Algorithms Explained
+===================================
 1. [Word2Vec](http://alexminnaar.com/word2vec-tutorial-part-i-the-skip-gram-model.html)
 2. Backpropagation
 
@@ -16,30 +16,30 @@
 
 5.
 
-### Functions
--------------------
+Functions
+===================
 #### Error Functions
 1. [Why use Cross Entropy] (https://jamesmccaffrey.wordpress.com/2013/11/05/why-you-should-use-cross-entropy-error-instead-of-classification-error-or-mean-squared-error-for-neural-network-classifier-training/)
 #### Activation Functions
 2. http://nn.readthedocs.org/en/rtd/transfer/
 
-### Code
-------------
+Code
+===================
 1. Very simple neural network implementation: http://iamtrask.github.io/2015/07/12/basic-python-network/
 2. NER - NLP from Scratch https://github.com/patverga/torch-ner-nlp-from-scratch)
 3. RNN LSTM Language modeling Torch code https://github.com/wojzaremba/lstm
 
 
-### FAQs
----------------
+FAQs
+================
 1. Why initialize NN with small random weights? (https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
 2. When is AdaGrad recommended for optimization? (https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
 3. What is the role of bias in NN? (http://stats.stackexchange.com/questions/159757/in-a-neural-network-do-biases-essentially-need-updates-when-being-trained)
 
-### Datasets
---------------
+Datasets
+================
 1. 1-billion word language modeling data set https://code.google.com/p/1-billion-word-language-modeling-benchmark/
 
-### References:
---------------------
+References:
+==================
 1. http://neuralnetworksanddeeplearning.com/
