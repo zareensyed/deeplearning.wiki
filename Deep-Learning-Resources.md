@@ -8,14 +8,14 @@ Deep Leaning Algorithms Explained
     
     [Backpropagation with diagrams](http://home.agh.edu.pl/~vlsi/AI/backp_t_en/backprop.html)
 
-3. [Recurrent Neural Networks](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
 4. RNNs
+
+ [Recurrent Neural Networks](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
    
-   RNNs LSTM (http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+   [RNNs LSTM](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
-   RNN applications (http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+   [RNN applications](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
-5.
 
 Functions
 ===================
@@ -27,21 +27,21 @@ Functions
 
 Code
 ===================
-1. Very simple neural network implementation in python: http://iamtrask.github.io/2015/07/12/basic-python-network/
-2. Word2vec in torch: https://github.com/yoonkim/word2vec_torch/blob/master/word2vec.lua
-2. NER - NLP from Scratch in torch: https://github.com/patverga/torch-ner-nlp-from-scratch
-3. RNN LSTM Language modeling in torch: https://github.com/wojzaremba/lstm
+1. [Very simple neural network implementation in python](http://iamtrask.github.io/2015/07/12/basic-python-network/)
+2. [Word2vec in torch](https://github.com/yoonkim/word2vec_torch/blob/master/word2vec.lua)
+3. [NER - NLP from Scratch in torch](https://github.com/patverga/torch-ner-nlp-from-scratch)
+4. [RNN LSTM Language modeling in torch](https://github.com/wojzaremba/lstm)
 
 
 FAQs
 ================
-1. Why initialize NN with small random weights? (https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
-2. When is AdaGrad recommended for optimization? (https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
-3. What is the role of bias in NN? (http://stats.stackexchange.com/questions/159757/in-a-neural-network-do-biases-essentially-need-updates-when-being-trained)
+1. [Why initialize NN with small random weights?](https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
+2. [When is AdaGrad recommended for optimization?](https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
+3. [Bias in NN](http://stats.stackexchange.com/questions/159757/in-a-neural-network-do-biases-essentially-need-updates-when-being-trained)
 
 Datasets
 ================
-1. 1-billion word language modeling data set https://code.google.com/p/1-billion-word-language-modeling-benchmark/
+1. [1-billion word language modeling data set](https://code.google.com/p/1-billion-word-language-modeling-benchmark/)
 
 References:
 ==================
