@@ -1,5 +1,6 @@
+
 Deep Leaning Algorithms Explained
-===================================
+=================================
 1. [Word2Vec](http://alexminnaar.com/word2vec-tutorial-part-i-the-skip-gram-model.html)
 2. Backpropagation
 
@@ -26,9 +27,10 @@ Functions
 
 Code
 ===================
-1. Very simple neural network implementation: http://iamtrask.github.io/2015/07/12/basic-python-network/
-2. NER - NLP from Scratch https://github.com/patverga/torch-ner-nlp-from-scratch)
-3. RNN LSTM Language modeling Torch code https://github.com/wojzaremba/lstm
+1. Very simple neural network implementation in python: http://iamtrask.github.io/2015/07/12/basic-python-network/
+2. Word2vec in torch: https://github.com/yoonkim/word2vec_torch/blob/master/word2vec.lua
+2. NER - NLP from Scratch in torch: https://github.com/patverga/torch-ner-nlp-from-scratch
+3. RNN LSTM Language modeling in torch: https://github.com/wojzaremba/lstm
 
 
 FAQs
