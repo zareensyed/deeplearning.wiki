@@ -30,8 +30,8 @@ Code
 1. [Very simple neural network implementation in python](http://iamtrask.github.io/2015/07/12/basic-python-network/)
 2. [Word2vec in torch](https://github.com/yoonkim/word2vec_torch/blob/master/word2vec.lua)
 3. [NER - NLP from Scratch in torch](https://github.com/patverga/torch-ner-nlp-from-scratch)
-4. [RNN LSTM Language modeling in torch](https://github.com/wojzaremba/lstm)
-
+4. [RNN LSTM Language modeling in torch using character rnn](https://github.com/karpathy/char-rnn)
+5. [RNN LSTM Language modeling in torch](https://github.com/wojzaremba/lstm)
 
 FAQs
 ================
