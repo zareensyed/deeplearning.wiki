@@ -46,3 +46,4 @@ Datasets
 References:
 ==================
 1. http://neuralnetworksanddeeplearning.com/
+2. Practice Matrix Derivatives http://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf
