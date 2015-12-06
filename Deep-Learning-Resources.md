@@ -38,6 +38,7 @@ FAQs
 1. [Why initialize NN with small random weights?](https://www.youtube.com/watch?v=DTbI7XisZcQ) See clip 29:00 to 34:00
 2. [When is AdaGrad recommended for optimization?](https://www.youtube.com/watch?v=DTbI7XisZcQ) 44:00 to 48:30
 3. [Bias in NN](http://stats.stackexchange.com/questions/159757/in-a-neural-network-do-biases-essentially-need-updates-when-being-trained)
+3. [What does "co-adaptation" mean?](https://www.quora.com/What-does-co-adaptation-of-neurons-in-a-Neural-network-mean)
 
 Datasets
 ================
