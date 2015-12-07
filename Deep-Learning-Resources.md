@@ -25,6 +25,10 @@ Functions
 #### Activation Functions
 2. http://nn.readthedocs.org/en/rtd/transfer/
 
+Derivations
+===================
+1. [Derivative of Sigmoid function](http://math.stackexchange.com/questions/78575/derivative-of-sigmoid-function-sigma-x-frac11e-x)
+
 Code
 ===================
 1. [A neural network in 11 lines of python code](http://iamtrask.github.io/2015/07/12/basic-python-network/)
