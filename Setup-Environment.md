@@ -1,4 +1,6 @@
 - Setup python environment (using miniconda)
+    - Preferably install tensorflow using conda if available (due to efficient libraries), see: http://www.kurious.pub/blog/Stop-Installing-Tensorflow-using-pip-for-performance-sake-3
+    
 ```
 chmod +x Miniconda3-latest-Linux-x86_64.sh 
 ./Miniconda3-latest-Linux-x86_64.sh 
